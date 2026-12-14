@@ -42,3 +42,4 @@ steps:
     with:
       name: CLASSFLOW-APK
       path: CLASSFLOW/app/build/outputs/apk/debug/*.apk
+      
